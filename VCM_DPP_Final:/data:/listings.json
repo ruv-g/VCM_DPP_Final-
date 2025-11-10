@@ -1,0 +1,259 @@
+Python 3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)] on darwin
+Enter "help" below or click "Help" above for more information.
+[
+  {
+    "id": "VA-PART-001",
+    "title": "Premium Leather Seat (A350) - Set of 10",
+    "aircraft": "A350-1000",
+    "part_type": "Seat",
+    "description": "Premium reclining leather seat assembly removed from Virgin A350 Upper Class. Reupholstered and foam replaced; structural frame inspected.",
+    "fmv": 3200,
+    "co2_saved": 300,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1527004013197-933c4bb611b3?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"aluminium_frame": "30%", "high_resilience_foam": "35%", "leather_textile": "35%"},
+      "certifications": ["Flammability EN 45545", "Smoke ISO 5659-2"],
+      "repair_history": ["2025-08-01: upholstery replaced", "2024-06-10: cushion foam replaced"],
+      "end_of_life": "Aluminium frame recycled; textiles to closed-loop recycler"
+    }
+  },
+  {
+    "id": "VA-PART-002",
+    "title": "Economy Seat (B787) - Batch x60",
+    "aircraft": "B787-9",
+    "part_type": "Seat",
+    "description": "Lightweight economy-class seats, cleaned and refurbished for ground use or hospitality conversions.",
+    "fmv": 950,
+    "co2_saved": 180,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"steel_frame": "40%", "foam": "30%", "synthetic_textile": "30%"},
+      "certifications": ["FAR 25.853 flammability", "ISO 5660-1 smoke test"],
+      "repair_history": ["2025-07-12: hinge repaired", "2023-11-05: fabric deep-clean"],
+      "end_of_life": "Metal recycled; foam to energy recovery; textiles to certified recycler"
+    }
+  },
+  {
+    "id": "VA-PART-003",
+    "title": "Seatbelt & Harness Set (A330) - Pack x50",
+    "aircraft": "A330-300",
+    "part_type": "Seatbelt",
+    "description": "Serviceable seatbelt assemblies removed under MRO procedures; cleaned, inspected and tagged.",
+    "fmv": 45,
+    "co2_saved": 5,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1558981359-2c7b3b1d9a13?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"nylon_webbing": "85%", "steel_buckle": "15%"},
+      "certifications": ["Maintenance tag present", "Cleaning certificate"],
+      "repair_history": ["2025-07-20: inspected and cleaned"],
+      "end_of_life": "Textile components to textile recycler; metal to scrap metal processor"
+    }
+  },
+  {
+    "id": "VA-PART-004",
+    "title": "Passenger Window Assembly (A350) - x5",
+    "aircraft": "A350-1000",
+    "part_type": "Window Assembly",
+    "description": "Window panes and shade assemblies suitable for architectural reuse; non-flight use unless re-certified.",
+    "fmv": 400,
+    "co2_saved": 60,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"polycarbonate_pane": "70%", "aluminium_frame": "30%"},
+      "certifications": ["MRO removal certificate"],
+      "repair_history": ["2024-11-05: shade replaced"],
+      "end_of_life": "Disassemble; separate plastics and metals for recycling"
+    }
+  },
+  {
+    "id": "VA-PART-005",
+    "title": "Overhead Bin Unit (A350) - x8",
+    "aircraft": "A350-1000",
+    "part_type": "Overhead Bin",
+    "description": "Overhead bin units ideal for conversion to storage cabinets or retail fixtures; structural frames reclaimed.",
+    "fmv": 650,
+    "co2_saved": 150,
+    "status": "reserved",
+    "image": "https://images.unsplash.com/photo-1567016432779-9d0d6a4f0c5b?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"composite_panels": "60%", "plastics": "40%"},
+      "certifications": ["MRO removal documentation"],
+      "repair_history": ["2025-06-10: structural check OK"],
+      "end_of_life": "Composite panels to specialist recycler; plastics downcycled where appropriate"
+    }
+  },
+  {
+    "id": "VA-PART-006",
+    "title": "Cabin Carpet Roll (B787) - x10",
+    "aircraft": "B787-9",
+    "part_type": "Carpet",
+    "description": "Recycled-nylon carpet rolls, deep-cleaned and edge resealed; suitable for commercial reuse.",
+    "fmv": 550,
+    "co2_saved": 120,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1617802691090-7f7e9e20e4e1?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"recycled_nylon": "85%", "backing": "15%"},
+      "certifications": ["ISO 14001 supplier", "EASA flammability test"],
+      "repair_history": ["2025-05-01: deep-clean and reseal"],
+      "end_of_life": "Return to manufacturer for closed-loop recycling"
+    }
+  },
+  {
+    "id": "VA-PART-007",
+    "title": "LED Panel Light Module (A330) - x12",
+    "aircraft": "A330-300",
+    "part_type": "Lighting",
+    "description": "Overhead LED lighting modules, re-tested and certified for ground reuse.",
+    "fmv": 290,
+    "co2_saved": 45,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1599492332971-4d0242c52a85?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"aluminium_housing": "40%", "led_modules": "40%", "polymer_lens": "20%"},
+      "certifications": ["EASA Form 1 (removal)"],
+      "repair_history": ["2025-03-10: LED driver replaced"],
+      "end_of_life": "Disassemble; electronic components recycled"
+    }
+  },
+  {
+    "id": "VA-PART-008",
+    "title": "Tray Table Assembly (A350) - x30",
+    "aircraft": "A350-1000",
+    "part_type": "Tray Table",
+    "description": "Lightweight tray tables removed from premium economy; ideal for upcycled furniture makers.",
+    "fmv": 80,
+    "co2_saved": 12,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"polymer_top": "60%", "aluminium_frame": "40%"},
+      "certifications": ["Serviceable inspection tag"],
+      "repair_history": ["2025-05-02: hinges replaced"],
+      "end_of_life": "Plastic to mechanical recycling stream; aluminium reclaimed"
+    }
+  },
+  {
+    "id": "VA-PART-009",
+    "title": "IFE Screen & Electronics (A350) - x5",
+    "aircraft": "A350-1000",
+    "part_type": "IFE",
+    "description": "In-flight entertainment displays and bracket assemblies, for reuse in training or refurbishment.",
+    "fmv": 750,
+    "co2_saved": 90,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1508814756741-6d5f2e6d0c23?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"lcd_panel": "60%", "circuitry": "30%", "plastic_bezel": "10%"},
+      "certifications": ["EASA Form 1 (removal)"],
+      "repair_history": ["2024-12-01: driver board refurbished"],
+      "end_of_life": "E-waste recycler; precious metals recovered"
+    }
+  },
+  {
+    "id": "VA-PART-010",
+    "title": "Galley Oven Unit (B787) - x2",
+    "aircraft": "B787-9",
+    "part_type": "Galley Equipment",
+    "description": "Galley oven units removed and refurbished for second-life applications.",
+    "fmv": 1500,
+    "co2_saved": 220,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"steel_body": "70%", "electrics": "30%"},
+      "certifications": ["Functional test report", "MRO removal record"],
+      "repair_history": ["2025-02-15: element replaced"],
+      "end_of_life": "Metal recycled; electrics to e-waste stream"
+    }
+  },
+  {
+    "id": "VA-PART-011",
+...     "title": "Sidewall Panel (A330) - x12",
+...     "aircraft": "A330-300",
+...     "part_type": "Sidewall Panel",
+...     "description": "Sidewall panels removed in retrofit; suitable for architectural reuse or display.",
+...     "fmv": 420,
+...     "co2_saved": 95,
+...     "status": "available",
+...     "image": "https://images.unsplash.com/photo-1549187774-b4e9f0455ce5?auto=format&fit=crop&w=1200&q=80",
+...     "dpp": {
+...       "composition": {"composite_shell": "70%", "trim": "30%"},
+...       "certifications": ["MRO removal certificate"],
+...       "repair_history": ["2025-04-20: trim replaced"],
+...       "end_of_life": "Composite to specialty recycler"
+...     }
+...   },
+...   {
+...     "id": "VA-PART-012",
+...     "title": "Air Cartridge Filter (A350) - x200",
+...     "aircraft": "A350-1000",
+...     "part_type": "Filter",
+...     "description": "Replaceable cartridge filters cleaned and inspected for reuse or safe disposal.",
+...     "fmv": 25,
+...     "co2_saved": 1,
+...     "status": "available",
+...     "image": "https://images.unsplash.com/photo-1582719478179-5e5f72a9b0c3?auto=format&fit=crop&w=1200&q=80",
+...     "dpp": {
+...       "composition": {"filter_media": "80%", "metal_frame": "20%"},
+...       "certifications": ["Service clean certificate"],
+...       "repair_history": ["2025-06-01: cleaned and packaged"],
+...       "end_of_life": "Filter media to energy recovery; metal recycled"
+...     }
+...   },
+...   {
+...     "id": "VA-PART-013",
+...     "title": "Window Shade Mechanism (B787) - x15",
+...     "aircraft": "B787-9",
+    "part_type": "Shade",
+    "description": "Window shade mechanisms suitable for exhibits or repurposing.",
+    "fmv": 60,
+    "co2_saved": 8,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"polymer_components": "60%", "metal_rollers": "40%"},
+      "certifications": ["Inspection tag present"],
+      "repair_history": ["2024-10-05: spring replaced"],
+      "end_of_life": "Components separated for appropriate recycling"
+    }
+  },
+  {
+    "id": "VA-PART-014",
+    "title": "Seat Foam Pad (A330) - x200",
+    "aircraft": "A330-300",
+    "part_type": "Foam Pad",
+    "description": "Seat foam pads, cleaned and graded — repurpose into insulation or soundproofing products.",
+    "fmv": 12,
+    "co2_saved": 2,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1542327897-5a590ad0e9c1?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"pu_foam": "100%"},
+      "certifications": ["Cleaning certificate"],
+      "repair_history": ["2025-05-01: cleaned and graded"],
+      "end_of_life": "Converted to building insulation or energy recovery"
+    }
+  },
+  {
+    "id": "VA-PART-015",
+    "title": "Cabin Curtain & Divider (A350) - x20",
+    "aircraft": "A350-1000",
+    "part_type": "Textile",
+    "description": "Curtains and dividers removed from premium cabins; cleaned and re-treated for reuse.",
+    "fmv": 40,
+    "co2_saved": 6,
+    "status": "available",
+    "image": "https://images.unsplash.com/photo-1520975911703-0b5f0e6dbb0d?auto=format&fit=crop&w=1200&q=80",
+    "dpp": {
+      "composition": {"recycled_polyester": "100%"},
+      "certifications": ["Fire retardant treatment certificate"],
+      "repair_history": ["2025-03-20: deep-clean and re-treat"],
+      "end_of_life": "Textiles returned into closed-loop recycling"
+    }
+  }
+]
