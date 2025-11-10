@@ -1,5 +1,3 @@
-Python 3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)] on darwin
-Enter "help" below or click "Help" above for more information.
 import streamlit as st
 import json, os, urllib.parse
 
@@ -82,39 +80,40 @@ def render_passport(item):
         st.markdown("### End-of-life guidance")
         st.write(item.get("dpp",{}).get("end_of_life",""))
 
-... # if QR / link target present, show that passport
-... if selected_id:
-...     rec = next((r for r in LISTINGS if r["id"]==selected_id), None)
-...     if rec:
-...         render_passport(rec)
-...     else:
-...         st.warning("No passport found for id: "+str(selected_id))
-... else:
-...     # browse grid
-...     shown = 0
-...     for item in LISTINGS:
-...         if aircraft_filter!="All" and item.get("aircraft")!=aircraft_filter: continue
-...         if type_filter!="All" and item.get("part_type")!=type_filter: continue
-...         if status_filter!="All" and item.get("status")!=status_filter: continue
-...         combined = (item.get("title","")+" "+item.get("id","")+" "+item.get("description","")).lower()
-...         if q and q.lower() not in combined: continue
-... 
-...         c1, c2 = st.columns([1,3])
-...         with c1:
-...             if item.get("image"):
-...                 st.image(item["image"], width=240)
-...             st.image(qr_url(item["id"]), width=120)
-...         with c2:
-...             st.markdown(f"**{item['title']}**  —  `{item['id']}`")
-...             st.write(item.get("description",""))
-...             st.write(f"**CO₂ saved:** {item.get('co2_saved',0)} kg  •  **Status:** {item.get('status')}")
-...             if st.button("View passport", key=f"view_{item['id']}"):
-...                 st.experimental_set_query_params(id=item['id'])
-...                 st.experimental_rerun()
-...         shown += 1
-... 
-...     if shown==0:
-...         st.info("No items matched your filters.")
-... 
-... st.markdown('---')
-... st.caption('Prototype • Virgin Atlantic — Digital Cabin Passports (VCM)')
+# if QR / link target present, show that passport
+if selected_id:
+    rec = next((r for r in LISTINGS if r["id"]==selected_id), None)
+    if rec:
+        render_passport(rec)
+    else:
+        st.warning("No passport found for id: "+str(selected_id))
+else:
+    # browse grid
+    shown = 0
+    for item in LISTINGS:
+        if aircraft_filter!="All" and item.get("aircraft")!=aircraft_filter: continue
+        if type_filter!="All" and item.get("part_type")!=type_filter: continue
+        if status_filter!="All" and item.get("status")!=status_filter: continue
+        combined = (item.get("title","")+" "+item.get("id","")+" "+item.get("description","")).lower()
+        if q and q.lower() not in combined: continue
+
+        c1, c2 = st.columns([1,3])
+        with c1:
+            if item.get("image"):
+                st.image(item["image"], width=240)
+            st.image(qr_url(item["id"]), width=120)
+        with c2:
+            st.markdown(f"**{item['title']}**  —  `{item['id']}`")
+            st.write(item.get("description",""))
+            st.write(f"**CO₂ saved:** {item.get('co2_saved',0)} kg  •  **Status:** {item.get('status')}")
+            if st.button("View passport", key=f"view_{item['id']}"):
+                st.experimental_set_query_params(id=item['id'])
+                st.experimental_rerun()
+        shown += 1
+
+    if shown==0:
+        st.info("No items matched your filters.")
+
+st.markdown('---')
+st.caption('Prototype • Virgin Atlantic — Digital Cabin Passports (VCM)')
+
